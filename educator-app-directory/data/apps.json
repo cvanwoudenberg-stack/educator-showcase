@@ -1,0 +1,66 @@
+[
+  {
+    "id": "seating-planner",
+    "title": "Classroom Seating Planner",
+    "description": "Build classroom seating plans with student constraints, grouping rules and room layouts.",
+    "category": "Classroom Management",
+    "url": "https://REPLACE-WITH-YOUR-SEATING-PLANNER.netlify.app",
+    "icon": "users",
+    "accent": "blue",
+    "tags": [
+      "Seating",
+      "Groups",
+      "Classroom"
+    ],
+    "featured": true,
+    "status": "Available"
+  },
+  {
+    "id": "punnett-square",
+    "title": "Punnett Square Explorer",
+    "description": "An interactive genetics tool for exploring inheritance, including incomplete dominance and codominance.",
+    "category": "Science",
+    "url": "https://REPLACE-WITH-YOUR-PUNNETT-SQUARE.netlify.app",
+    "icon": "dna",
+    "accent": "green",
+    "tags": [
+      "Biology",
+      "Genetics",
+      "Interactive"
+    ],
+    "featured": true,
+    "status": "Available"
+  },
+  {
+    "id": "government-explorer",
+    "title": "Canadian Government Explorer",
+    "description": "Explore Canada's branches of government and follow how a bill becomes law.",
+    "category": "Social Studies",
+    "url": "https://REPLACE-WITH-YOUR-GOVERNMENT-EXPLORER.netlify.app",
+    "icon": "landmark",
+    "accent": "purple",
+    "tags": [
+      "Canada",
+      "Civics",
+      "Government"
+    ],
+    "featured": false,
+    "status": "Available"
+  },
+  {
+    "id": "offside-explainer",
+    "title": "Offside Rule Interactive",
+    "description": "Move players on the field to test whether a pass is onside or offside.",
+    "category": "Physical Education",
+    "url": "https://REPLACE-WITH-YOUR-OFFSIDE-EXPLAINER.netlify.app",
+    "icon": "move",
+    "accent": "orange",
+    "tags": [
+      "Soccer",
+      "Rules",
+      "Interactive"
+    ],
+    "featured": false,
+    "status": "Available"
+  }
+]
