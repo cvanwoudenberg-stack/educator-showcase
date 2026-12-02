@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A collection of practical, interactive tools for teachers and educators.">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Educator Tools — App Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Educator Tools home">
+        <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+        <span>Educator<span class="brand-light">Tools</span></span>
+      </a>
+      <div class="topbar-right">
+        <span class="public-pill"><span class="pulse"></span> Open library</span>
+        <a class="about-link" href="#about">About</a><a class="about-link" href="admin.html">Admin</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> A practical toolkit for educators</div>
+          <h1>Good tools.<br><span>More time to teach.</span></h1>
+          <p class="hero-description">A growing collection of interactive classroom tools, learning activities and resources. Find a tool, open it, and get started.</p>
+          <div class="hero-meta"><span class="meta-dot"></span><span id="tool-count">Loading tools…</span><span class="meta-divider">·</span><span>Made for educators</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-tile tile-back"><span class="tile-symbol">✳</span></div>
+          <div class="hero-tile tile-front"><span class="tile-symbol">✦</span><span class="tile-caption">TEACH<br>CREATE<br>EXPLORE</span></div>
+          <div class="floating-note note-one">↗ Learn by doing</div>
+          <div class="floating-note note-two">✎ Built for the classroom</div>
+        </div>
+      </section>
+
+      <section class="library-section" aria-labelledby="library-heading">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow small-eyebrow">Explore the library</div>
+            <h2 id="library-heading">Find your next tool</h2>
+          </div>
+          <div class="library-count" id="result-count"></div>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="search" type="search" placeholder="Search tools, subjects or keywords…" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <div class="category-wrap">
+            <label class="sr-only" for="category">Filter by category</label>
+            <select id="category"><option value="All">All categories</option></select>
+          </div>
+        </div>
+
+        <div class="featured-row" id="featured-row"></div>
+        <div class="cards-grid" id="apps-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-icon">⌕</div>
+          <h3>No tools found</h3>
+          <p>Try a different search or category.</p>
+          <button id="clear-filters" class="text-button">Clear filters</button>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-icon">✦</div>
+        <div><h2>A library that keeps growing</h2><p>These tools are shared for teachers and educators to explore and use. New resources can be added as they become available.</p></div>
+        <a class="back-top" href="#">Back to top ↑</a>
+      </section>
+    </main>
+
+    <footer><span>EducatorTools</span><span>Independent classroom tools · Shared with educators</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
